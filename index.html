@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-look="light">
+<head>
+<meta charset="utf-8">
+<title>Doukas Drive 2027</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#dcebf8">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Doukas Drive">
+<meta property="og:title" content="Doukas Drive 2027">
+<meta property="og:description" content="A light blue calendar for every drive of the year.">
+<meta property="og:image" content="icons/preview.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="icons/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="shut" data-shut="front">
+<div id="bg"></div>
+<header id="bar">
+  <button class="brand" data-a="cover" aria-label="Close the book">2027</button>
+  <nav id="tabs" aria-label="Calendar pages"></nav>
+  <div id="tools"></div>
+</header>
+<main id="wrap">
+  <nav id="months" aria-label="Months"></nav>
+  <div id="book"><div id="sp">
+    <section class="page pL" id="L"><div class="in"><div class="c"></div><div class="layer"></div></div></section>
+    <section class="page pR" id="R"><div class="in"><div class="c"></div><div class="layer"></div></div></section>
+  </div></div>
+  <button class="cor cl" data-a="step" data-v="-1" aria-label="Turn the page back"></button>
+  <button class="cor cr" data-a="step" data-v="1" aria-label="Turn the page forward"></button>
+  <i class="mo" id="mL" hidden></i><i class="mo r" id="mR" hidden></i>
+  <div id="covF"></div><div id="covB"></div>
+  <div id="fx" aria-hidden="true" hidden></div>
+  <div class="rings" id="rings"></div>
+</main>
+<aside id="tray" hidden></aside>
+<div id="timer" hidden></div>
+<div id="warn" role="status" hidden></div>
+<div id="toast" role="status"></div>
+<dialog id="dlg"></dialog>
+<script src="notes.js"></script>
+<script src="app.js"></script>
+<script src="timer.js"></script>
+<script src="save.js"></script>
+<script src="extra.js"></script>
+<script src="road.js"></script>
+<script src="pwa.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
